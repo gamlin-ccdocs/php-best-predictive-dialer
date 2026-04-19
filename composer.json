@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/best-predictive-dialer",
+    "description": "Best Predictive Dialer 2026: The Definitive Comparison",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "best",
+        "predictive",
+        "dialer"
+    ],
+    "homepage": "https://vicistack.com/blog/best-predictive-dialer/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\BestPredictiveDialer\\": "src/"
+        }
+    }
+}
